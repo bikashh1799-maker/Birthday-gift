@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise For Diksha ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body, html {
+            margin: 0; padding: 0; width: 100%; height: 100%;
+            overflow-x: hidden;
+        }
+        
+        /* COMMON BACKGROUND FOR ALL SECTIONS */
+        .master-bg {
+            background: linear-gradient(135deg, #159a9c 0%, #ff4d6d 100%);
+            min-height: 100vh; width: 100%; display: flex; 
+            flex-direction: column; justify-content: center; align-items: center;
+            position: relative;
+        }
+
+        .heart-float {
+            position: absolute; color: rgba(255, 255, 255, 0.4);
+            font-size: 20px; animation: floatUp 6s linear infinite; z-index: 1;
+        }
+        @keyframes floatUp {
+            0% { transform: translateY(110vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+        }
+
+        .bg-mega-text {
+            position: absolute; width: 100%; text-align: center;
+            font-family: 'Great Vibes', cursive; 
+            font-size: 30vw; color: rgba(255, 20, 147, 0.25); 
+            z-index: 0; pointer-events: none; line-height: 1.2; top: 0; white-space: pre-line;
+        }
+
+        #main-container { text-align: center; z-index: 10; width: 100%; }
+
+        #gift-wrapper { position: relative; display: inline-block; width: 220px; cursor: pointer; }
+        .gift-img { width: 200px; transition: transform 1.2s ease-in-out; filter: drop-shadow(0 0 15px rgba(255,215,0,0.5)); }
+
+        .butterfly {
+            position: absolute; font-size: 28px; pointer-events: none;
+            z-index: 100; opacity: 0; left: 50%; top: 40%;
+        }
+        @keyframes elegantFly {
+            0% { transform: translate(-50%, 0) scale(0.3) rotate(0deg); opacity: 0; }
+            20% { opacity: 1; }
+            100% { transform: translate(var(--x), var(--y)) scale(1.4) rotate(var(--r)); opacity: 0; }
+        }
+
+        #main-text {
+            font-size: 30px; color: #FFD700; font-family: 'Dancing Script', cursive;
+            opacity: 0; margin-top: 20px; transition: 2s;
+        }
+
+        #photo-card {
+            display: none; background: rgba(255, 255, 255, 0.9); 
+            padding: 12px; border-radius: 20px;
+            box-shadow: 0 0 40px rgba(255, 77, 109, 0.8);
+            max-width: 280px; margin: auto; border: 6px solid #ff4d6d;
+        }
+        #card-img { width: 100%; border-radius: 12px; }
+        #card-caption { margin: 15px 0; font-size: 24px; color: #d81b60; font-family: 'Dancing Script'; font-weight: bold; }
+
+        /* FULL SCREEN POEM PAGE */
+        #poem-section {
+            display: none; width: 100%; min-height: 100vh;
+            background: linear-gradient(to bottom, #fff0f3, #ff8fa3, #ff4d6d); /* Deep Romantic Gradient */
+            z-index: 200; padding: 40px 20px; box-sizing: border-box;
+            overflow-y: auto; text-align: center;
+        }
+        .poem-content-wrapper {
+            max-width: 600px; margin: 0 auto;
+        }
+        .poem-text {
+            color: #ffffff; font-size: 22px; font-family: 'Dancing Script'; 
+            line-height: 1.6; text-align: left; text-shadow: 1px 1px 5px rgba(0,0,0,0.2);
+        }
+        .scroll-hint-text {
+            color: #FFD700; font-family: 'Dancing Script'; font-size: 20px;
+            margin-bottom: 20px; animation: bounce 2s infinite;
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+            40% {transform: translateY(-10px);}
+            60% {transform: translateY(-5px);}
+        }
+    </style>
+</head>
+<body>
+    <audio id="bg-music" src="song.mp3" loop></audio>
+
+    <div id="master-container" class="master-bg">
+        <div class="bg-mega-text">happy
+            birthday
+            my
+            dear
+            diksha
+            🫂🌸</div>
+
+        <div id="main-container">
+            <div id="gift-wrapper" onclick="handleBoxOpening()">
+                <img id="box-image" src="./Box_closed.png" class="gift-img">
+                <p id="tap-text" style="color: #FFD700; font-family: 'Dancing Script'; font-size: 22px;">tap to open 🎁</p>
+            </div>
+            <p id="main-text">I have something for you my girl...</p>
+            <div id="photo-card">
+                <img id="card-img" src="">
+                <p id="card-caption"></p>
+            </div>
+        </div>
+    </div>
+
+    <div id="poem-section">
+        <div class="poem-content-wrapper">
+            <div class="scroll-hint-text">Scroll down for my message Diksha ❤️ ↓</div>
+            <h1 style="color: #FFD700; font-family: 'Great Vibes'; font-size: 45px; margin-bottom: 30px;">Happy Birthday! 🫂</h1>
+            
+            <p class="poem-text">
+                Hello my dear girl..❤️<br>
+                Wishing you a very very happy and joyous birthday..🫂🌸🎉🎂<br><br>
+                My girl..my bestie..my cutie..my beauty..I pray this and all your birthdays bring you the happiest..successful..celebrating and a perfectly fine health all your life..🌹🌻<br><br>
+                Diksha you are the best person I have met in my life..happy and lucky to meet such a glorious person in my life and now I have you as my bestie..today on your birthday just wanted to tell you that aap awesome ho..aap talented ho..aap topper ho..aap unique ho and many more Jo shabdo mai kabhi bta bhi na pau mai..thanks for coming in my life..<br><br>
+                As person aap bohot acchi insan ho..aap kind ho..ap calm ho..aap sunshine ho..aap hi Moon ho..most importantly aap dil se acchi ho (obviously dil bhi bada hai😌)..yeh lines mujhe apki tarrif krne ke liye likhna tha pr likhte hue I realised that whatever I wrote is actually true..you always prove to be best atleast in my case and your academics..apse baat krke hamesha mujhe sukoon hi Mila hai..shanti hi feel hoti hai or you give me support..you are my favourite person Diksha..everything about you is my favourite..your eyes..lips..cheeks..and those 2 most favourite things of mine(you get it right😌)..you look just like an angel my baby..<br><br>
+                Aaj I just wanted to let you know how unique and rare you are in this world..apki khusiyan aisi hi bani rahe and aap life mai bohot successful bano is my wish..you achieve your dreams and be a proud Pharmacist..Very very very happy birthday Diksha..my hottest..sexiest..most beautiful..preetiest ..most elegant..glossing..and obviously the best person..sacche dil wali(bade dil wali as weli)..🎂❤️🌸🎉..keep shining and becoming the best of yourself..<br><br>
+                Bhagwan par bharosa rakhna aap or khud ko hamesha smile krne ke reasons deti rehna ..I am very proud of you my girl and we all as a family too..or mai hamesha apke sath hu or rahunga..haar ek moment pr🫂❤️🤗<br><br>
+                
+                <span style="color:#FFD700; font-size: 28px; font-weight:bold;">A few lines for you:</span><br><br>
+                Apki life ka sara formula perfectly balanced ho and results beautiful ho..😊<br>
+                Apki smile hamesha bani rahe and aap glow karti raho🥰😌<br>
+                Sath hu apka ghabrana nhi or sirf ek hug phir kabhi problem ayegi nhi..🤗<br>
+                Aap ho meri favourite person bcz aap ho meri haar mood ka perfect description..😌❤️<br>
+                Life mai ayegi ups and down pr hum dono rahenge hamesha ek dusre ke around..🫂<br>
+                Be the happiest on your birthday also all year around since am the best person you found..😌😂<br><br>
+                Last but not the least very happy birthday my girl apke sath rahunga haar pal har pal🤗
+            </p>
+            <div style="font-size: 60px; margin-top: 40px;">🎂🌹🌸🫂✨</div>
+        </div>
+    </div>
+
+    <script>
+        // Floating Hearts Logic
+        const master = document.getElementById('master-container');
+        for (let i = 0; i < 15; i++) {
+            let h = document.createElement('div');
+            h.className = 'heart-float'; h.innerHTML = '❤️';
+            h.style.left = Math.random() * 100 + 'vw';
+            h.style.animationDuration = (Math.random() * 3 + 4) + 's';
+            h.style.animationDelay = Math.random() * 5 + 's';
+            document.body.appendChild(h);
+        }
+
+        const myCaptions = ["✧ Meri Hotty ❤️ ✧", "✧ Meri Beauty ❤️ ✧", "✧ Meri Pretty Girl ❤️ ✧", "✧ Meri Baddie ❤️ ✧", "✧ Meri Lovely ❤️ ✧", "✧ Meri Sexy ❤️ ✧", "✧ Meri Very Sexy ❤️ ✧", "✧ Meri Cutie ❤️ ✧", "✧ Meri Favee ❤️ ✧", "✧ Meri Fairy ❤️ ✧", "✧ Meri Glossy ❤️ ✧", "✧ Meri Shiny Star ❤️ ✧", "✧ happy birthday my girl❤️🌹 ✧"];
+
+        function handleBoxOpening() {
+            const music = document.getElementById('bg-music');
+            music.currentTime = 8;
+            music.play();
+            document.getElementById('box-image').style.transform = "translateY(-15px)";
+            document.getElementById('tap-text').style.opacity = "0";
+            setTimeout(() => {
+                document.getElementById('box-image').src = "./Box_open.png";
+                for(let i=0; i<15; i++) { setTimeout(createSlowButterfly, i * 400); }
+            }, 1200);
+            setTimeout(() => { document.getElementById('main-text').style.opacity = '1'; }, 3500);
+            setTimeout(() => {
+                document.getElementById('gift-wrapper').style.display = 'none';
+                document.getElementById('main-text').style.display = 'none';
+                document.getElementById('photo-card').style.display = 'block';
+                showPhotos(1);
+            }, 9000);
+        }
+
+        function createSlowButterfly() {
+            const b = document.createElement('div');
+            b.className = 'butterfly';
+            b.innerHTML = Math.random() > 0.5 ? '🌸🦋' : '🌸❤️';
+            const x = (Math.random() - 0.5) * 400; 
+            const y = - (Math.random() * 450 + 200); 
+            const r = (Math.random() - 0.5) * 140; 
+            b.style.setProperty('--x', `${x}px`);
+            b.style.setProperty('--y', `${y}px`);
+            b.style.setProperty('--r', `${r}deg`);
+            b.style.animation = `elegantFly 7s ease-out forwards`;
+            document.getElementById('gift-wrapper').appendChild(b);
+        }
+
+        function showPhotos(idx) {
+            if (idx > 13) {
+                document.getElementById('master-container').style.display = 'none';
+                document.getElementById('poem-section').style.display = 'block';
+                window.scrollTo(0,0);
+                return;
+            }
+            document.getElementById('card-img').src = `./${idx}.jpg`;
+            document.getElementById('card-caption').innerText = myCaptions[idx - 1];
+            setTimeout(() => showPhotos(idx + 1), 8000); 
+        }
+    </script>
+</body>
+</html>
